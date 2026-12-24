@@ -290,6 +290,8 @@ const config: Config = {
     ],
   ],
 
+  clientModules: [require.resolve('./src/clientModules/snow.ts')],
+
   themes: [['@docusaurus/theme-classic', { customCss: require.resolve('./src/css/custom.css') }]],
 
   themeConfig: {
